@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Root Cause | ICT Legal Awareness RCA</title>
+<style>
+  /* GENERAL STYLES */
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background: linear-gradient(-45deg, #2196f3, #64b5f6, #1976d2, #42a5f5);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  header {
+    background-color: rgba(25, 118, 210, 0.85);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+  }
+
+  nav {
+    background-color: rgba(21, 101, 192, 0.95);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #bbdefb;
+    text-decoration: underline;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .root-cause-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInPop 1.2s forwards;
+  }
+
+  @keyframes fadeInPop {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .root-cause-card p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: #fff;
+  }
+
+  .highlight {
+    font-weight: 700;
+    color: #ffeb3b;
+  }
+
+  .emoji {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  footer {
+    background-color: rgba(21, 101, 192, 0.95);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-weight: 500;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+  }
+
+  @media (max-width: 768px) {
+    .root-cause-card p {
+      font-size: 1.1rem;
+    }
+    header h1 {
+      font-size: 1.4rem;
+    }
+    nav a {
+      margin: 6px 12px;
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .root-cause-card p {
+      font-size: 1rem;
+    }
+    header h1 {
+      font-size: 1.2rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Root Cause — ICT Legal Awareness RCA</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About RCA</a>
+  <a href="rootcause.html" aria-current="page">Root Cause</a>
+  <a href="analysis.html">Analysis</a>
+</nav>
+
+<main>
+  <div class="root-cause-card">
+    <span class="emoji">🧑‍💻</span>
+    <p>
+      The root cause of the problem is 
+      <span class="highlight">
+        the insufficient integration of ICT laws and digital ethics education in the school curriculum, which leads to poor awareness and understanding among students.
+      </span>
+    </p>
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 ICT Legal Awareness Project | Q2_Group8_ONL8-1 Webpage
+</footer>
+
+</body>
+</html>
